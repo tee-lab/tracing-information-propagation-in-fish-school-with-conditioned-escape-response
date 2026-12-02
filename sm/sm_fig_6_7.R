@@ -241,16 +241,16 @@ plt.dtw <- ggplot(df.sum.dist.tw, aes(x = f.id,y = emmean,
   theme(
     axis.title = element_text(size = 28, color = "black"),
     axis.text = element_text(size = 40, color = "black"),
-    # legend.text = element_text(size = 30),
-    # legend.position = "inside",
-    # legend.position.inside = c(0.5, 0.12),
-    # legend.direction = "vertical",
-    # legend.background = element_rect(fill = "transparent", color = NA),
-    # legend.key = element_rect(fill = "transparent", color = NA),
+    legend.text = element_text(size = 30),
+    legend.position = "inside",
+    legend.position.inside = c(0.5, 0.12),
+    legend.direction = "vertical",
+    legend.background = element_rect(fill = "transparent", color = NA),
+    legend.key = element_rect(fill = "transparent", color = NA),
     panel.border = element_rect(colour = "black", linewidth = 2),
     axis.ticks = element_line(colour = "black", linewidth = 1.5),
-    axis.ticks.length = unit(-0.2, "cm"),
-    legend.position = "none"
+    axis.ticks.length = unit(-0.2, "cm")
+    # legend.position = "none"
   )
 
 print(plt.dtw)

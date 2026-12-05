@@ -4,8 +4,15 @@ clc
 
 %% load data
 
-all_cross_add_data = load("all_cross_add_data.mat"); % load all pos, vel data
-load("all_cross_add_data.mat", "dt", "n", "no_exp", "tank_max_x", "tank_min_x", "tank_middle", "del_step")
+all_cross_add_data = load("all_crossing_all_data.mat"); % load all pos, vel data
+
+dt = 0.01;
+n = 5;
+no_exp = 78;
+tank_max_x = 28.5;
+tank_min_x = 22.5;
+tank_middle = 25.5;
+del_step = 5;
 
 time_scale = 2; % if 1 start time of escape is tcross_centre, if 2 then it is time of light on
 smooth_window = 5;
@@ -14,7 +21,7 @@ no_treat = 3; % ini, escape, relax
 t_cut_min = -0.5;
 t_cut_max = 3;
 
-tcross_add_data = struct();
+tcross_data = struct();
 
 ini_color = "#33b1ff";
 esp_color = "#fa4d56";
@@ -318,7 +325,7 @@ for e = 1:no_exp
 
 end
 
-save('tcross_add_data.mat', '-struct', "tcross_add_data")
+save('tcross_data.mat', '-struct', "tcross_add_data")
 
 %% plotting average plots
 

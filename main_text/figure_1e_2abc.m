@@ -43,7 +43,7 @@ relax_color = "#097969";
 font_size = 30;
 lw_plot = 2;
 lw_axis = 2;
-lw_xline = 5;
+lw_xline = 8;
 x_min_lim = -0.5;
 x_max_lim = 3;
 tl_major = 0.02;
@@ -200,11 +200,11 @@ plt_count = plt_count + 1;
 fig = figure(plt_count);
 fig.Position = [300, 1200, 800, 700];
 
-plot(t_plt, m(t_st:t_skip:t_end), 'LineWidth', 1.25, 'Color', two_d_color)
-hold on
 plot(t_plt, mx(t_st:t_skip:t_end), 'LineWidth', 1.25, 'Color', md_x_color)
 hold on
 plot(t_plt, my(t_st:t_skip:t_end), 'LineWidth', 1.25, 'Color', md_y_color)
+hold on
+plot(t_plt, m(t_st:t_skip:t_end), 'LineWidth', 1.25, 'Color', two_d_color)
 hold on
 xline(0, '--r', 'LineWidth', lw_xline)
 hold on
@@ -270,13 +270,13 @@ plt_count = plt_count + 1;
 fig = figure(plt_count);
 fig.Position = [300, 1200, 800, 700];
 
-plot(t_plt, mean_dist_gc(t_st:t_skip:t_end), 'LineWidth', lw_xline, 'Color', two_d_color)
-hold on
 plot(t_plt, mean_gc_x(t_st:t_skip:t_end), 'LineWidth', lw_xline, 'Color', md_x_color)
 hold on
 plot(t_plt, mean_gc_y(t_st:t_skip:t_end), 'LineWidth', lw_xline, 'Color', md_y_color)
 hold on
 plot(t_plt, mean_dist_pf_gc_wc(t_st:t_skip:t_end), 'LineWidth', lw_xline, 'Color', 'k')
+hold on
+plot(t_plt, mean_dist_gc(t_st:t_skip:t_end), 'LineWidth', lw_xline, 'Color', two_d_color)
 hold on
 xline(0, '--r', 'LineWidth', lw_xline)
 hold on

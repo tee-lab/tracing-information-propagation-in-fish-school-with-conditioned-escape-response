@@ -4,9 +4,13 @@ clc
 
 %% 
 
-all_cross_add_data = load("all_cross_add_data.mat");
-tcross_data = load('tcross_add_data.mat');
-load("all_cross_add_data.mat", "dt", "n", "no_exp", "tank_max_x", "tank_min_x", "tank_middle")
+all_cross_add_data = load("all_crossing_all_data.mat");
+tcross_data = load('tcross_data.mat');
+
+dt = 0.01;
+n = 5;
+no_exp = 78;
+
 smooth_window = 5;
 max_delay = 75; % max delay
 min_ts_length = 10;

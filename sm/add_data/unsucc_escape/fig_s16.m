@@ -112,17 +112,21 @@ max_spd = max(max(speed_all(:,2:end)));
 [~, spd_sort_id] = sort(speed_all(:,1));
 speed_all = speed_all(spd_sort_id,:);
 
-spd_cf_ts_ideal = readmatrix('spd_cf_ts_mt.csv');
-errorbar(spd_cf_ts_ideal(:,1), spd_cf_ts_ideal(:,2), spd_cf_ts_ideal(:,3), ...
-    '-o', 'LineWidth', 2, 'Color', speed_plt_color(2))
+% spd_cf_ts_ideal = readmatrix('spd_cf_ts_mt.csv');
+% errorbar(spd_cf_ts_ideal(:,1), spd_cf_ts_ideal(:,2), spd_cf_ts_ideal(:,3), ...
+%     '-o', 'LineWidth', 2, 'Color', speed_plt_color(2))
+
+spd_cf_ts_all_comb = readmatrix('spd_cf_ts_combined.csv');
+errorbar(spd_cf_ts_all_comb(:,1), spd_cf_ts_all_comb(:,2), spd_cf_ts_all_comb(:,3), ...
+    '-o', 'LineWidth', 2, 'Color', speed_plt_color(4))
 
 hold on  
 
-spd_cf_ts_add = readmatrix('spd_cf_ts_all_cross_conf.csv');
-errorbar(spd_cf_ts_add(:,1), spd_cf_ts_add(:,2), spd_cf_ts_add(:,3), ...
-    '-o', 'LineWidth', 2, 'Color', speed_plt_color(3))
-
-hold on
+% spd_cf_ts_add = readmatrix('spd_cf_ts_all_cross_conf.csv');
+% errorbar(spd_cf_ts_add(:,1), spd_cf_ts_add(:,2), spd_cf_ts_add(:,3), ...
+%     '-o', 'LineWidth', 2, 'Color', speed_plt_color(3))
+% 
+% hold on
 
 for i = 2:2    
 
@@ -157,7 +161,7 @@ end
 xline(0, '--r', 'LineWidth', lw_xline)
 hold off
 
-legend({'All fish cross (considered, N = 53)', 'All fish cross (confounded, N = 25)', ...
+legend({'All fish cross (N = 78)', ...
     'Partial crossing (N = 22)'}, ...
     'Location', 'southeast', 'FontSize', 23)
 legend('box','off')

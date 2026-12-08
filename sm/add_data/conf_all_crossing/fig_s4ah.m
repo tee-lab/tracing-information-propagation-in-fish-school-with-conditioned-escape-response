@@ -442,7 +442,7 @@ ax.YAxis.MinorTickValues = 0:.1:1;
 xlabel('Normalised time')
 ylabel('Mean polarisation')
 
-% exportgraphics(gca, 'pol_ts_data.pdf', 'ContentType', 'vector')
+exportgraphics(gca, 'pol_ts_data.pdf', 'ContentType', 'vector')
 
 %% Group cohesion 2d.
 
@@ -589,7 +589,7 @@ ax = gca;
 ax.XAxis.MinorTickValues = -1:0.5:x_max_lim;  % Minor X-ticks every 0.1
 ax.YAxis.MinorTickValues = 0:1:10;
 
-% exportgraphics(gca, 'disp_ts_data.pdf', 'ContentType', 'vector')
+exportgraphics(gca, 'disp_ts_data.pdf', 'ContentType', 'vector')
 
 %% Time difference between crossing the first, centre and last barrier
 
@@ -653,7 +653,7 @@ set(gca, 'XLim', [st_id-0.5 n+0.2], 'XTick', st_id:n, ...
 xlabel('Crossing rank', 'FontSize', 27)
 ylabel('Time since previous crossed (s)', 'FontSize', 27)
 
-% exportgraphics(gca, 'time_sice_prev_fish_data.pdf', 'ContentType', 'vector')
+exportgraphics(gca, 'time_sice_prev_fish_data.pdf', 'ContentType', 'vector')
 
 % time difference in crossing first barrier in normalised time
 
@@ -691,8 +691,8 @@ ax.YAxis.MinorTickValues = 0:.05:1;
 xlabel('Crossing rank')
 ylabel('Normalised time since \newline previous fish crossed', 'FontSize', 28)
 
-% exportgraphics(gca, 'normalised_time_sice_previous_fish_crossed.pdf', ...
-%     'ContentType', 'vector')
+exportgraphics(gca, 'normalised_time_sice_previous_fish_crossed.pdf', ...
+    'ContentType', 'vector')
 
 %% time to cross 1st barrier after turning on green light
 
@@ -729,7 +729,7 @@ set(gca, 'XLim', [st_id-0.5 n+0.2], 'XTick', st_id:n, ...
 xlabel('Crossing rank', 'FontSize', 27)
 ylabel('Time since green light on (s)', 'FontSize', 27)
 
-% exportgraphics(gca, 'time_sice_green_light_on_data.pdf', 'ContentType', 'vector')
+exportgraphics(gca, 'time_sice_green_light_on_data.pdf', 'ContentType', 'vector')
 
 %% time to cross after greenlight in normalised time
 
@@ -767,7 +767,7 @@ set(gca, 'XLim', [st_id-0.2 n+0.2], 'XTick', st_id:n, ...
 ax = gca;
 ax.YAxis.MinorTickValues = 0:.1:1;
 
-% exportgraphics(gca, 'normalised_time_sice_green_light_on_data.pdf', 'ContentType', 'vector')
+exportgraphics(gca, 'normalised_time_sice_green_light_on_data.pdf', 'ContentType', 'vector')
 
 %% plotting all speed
 
@@ -831,7 +831,7 @@ ax.YAxis.MinorTickValues = 0:2:30;
 xlabel('Normalised time')
 ylabel('Mean speed (cm/s)')
 
-% exportgraphics(gca, 'speed_ts_data.pdf', 'ContentType', 'vector')
+exportgraphics(gca, 'speed_ts_data.pdf', 'ContentType', 'vector')
 
 %% plotting distributions of speeds in initial, eps and relax phase
 
@@ -864,7 +864,7 @@ legend('Box', 'off')
 xlabel('Speed (cm/s)')
 ylabel('PDF')
 
-% exportgraphics(gca, 'speed_dist.pdf', 'ContentType', 'vector')
+exportgraphics(gca, 'speed_dist.pdf', 'ContentType', 'vector')
 
 %% plotting polarisation in ini, esp and relax phase
 
@@ -895,7 +895,7 @@ ylabel('PDF')
 legend({'Initial', 'Escape', 'Relax'}, 'Location', 'best')
 legend('Box', 'off')
 
-% exportgraphics(gca, 'pol_dist.pdf', 'ContentType', 'vector')
+exportgraphics(gca, 'pol_dist.pdf', 'ContentType', 'vector')
 
 %% plotting distribution of group cohesion
 
@@ -924,4 +924,4 @@ ylabel('PDF')
 legend({'Initial', 'Escape', 'Relax'}, 'Location', 'best')
 legend('Box', 'off')
 
-% exportgraphics(gca, 'disp_dist.pdf', 'ContentType', 'vector')
+exportgraphics(gca, 'disp_dist.pdf', 'ContentType', 'vector')

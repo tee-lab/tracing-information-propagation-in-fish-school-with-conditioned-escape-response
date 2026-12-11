@@ -63,8 +63,7 @@ obtained from the model.
 1. **Simulate the model:** Run `/null_model/sim_data_mp.m` to simulate the null model described 
 in the electronic supplementary material section S1.
 2. **Calculate group properties:** Run `/null_model/grp_properties.m` to generate electronic 
-supplementary material figure S5. This code also generates the mean group speed for the null model (figure S6), 
-which can be compared with figure 2g of the collective escape model. 
+supplementary material figure S5. This code also generates the mean group speed for the null model (figure S9), which can be compared with figure 2g of the collective escape model. 
 3. **Leader-follower interaction network:** Run `/null_model/pert_test_exp.m` to construct the 
 leader-follower network described in Section 3b of the main text and reproduce figure S11. This script 
 generates a `.csv` file containing the leader-follower data. Run `/model/interaction_net_ana.m` 
